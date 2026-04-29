@@ -1,0 +1,27 @@
+# Compiled Object files
+*.o
+*.obj
+*.out
+
+# Compiled executables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build directory
+build/
+
+# Logs and errors
+*.log
+compile_err.txt
+
+# Editor and IDE settings
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+
+# MacOS stuff
+.DS_Store
