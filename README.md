@@ -4,13 +4,13 @@ A lightweight HTTP server built in C++ using the Mongoose networking library. Th
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 This project explores system-level backend development in C++ by working with an HTTP server architecture. It focuses on understanding request-response flow, networking abstractions, and backend server design.
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * C++
 * Mongoose (Networking Library)
@@ -19,7 +19,7 @@ This project explores system-level backend development in C++ by working with an
 
 ---
 
-## ✨ Features
+##  Features
 
 * Handles HTTP requests and sends responses
 * Implements request parsing and response generation
@@ -29,7 +29,7 @@ This project explores system-level backend development in C++ by working with an
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 1. Server initializes event manager using Mongoose
 2. Listens on a specified port
@@ -39,13 +39,13 @@ This project explores system-level backend development in C++ by working with an
 
 ---
 
-## 🔄 Request Flow
+##  Request Flow
 
 Client → HTTP Request → Server (Mongoose) → Handler Function → Response → Client
 
 ---
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 ### Clone the repository
 
@@ -68,14 +68,14 @@ g++ example.cpp RESTserver/mongoose.c RESTserver/RESTserver.cpp -o server
 
 ---
 
-## 🌐 Usage
+##  Usage
 
 Open:
 http://localhost:8000
 
 ---
 
-## ⚠️ Notes
+##  Notes
 
 * Uses Mongoose to abstract low-level socket handling
 * Thread pool implementation exists in the codebase but may require compatible compiler support
@@ -83,7 +83,7 @@ http://localhost:8000
 
 ---
 
-## 📚 What I Learned
+##  What I Learned
 
 * How HTTP servers process requests internally
 * Request-response lifecycle
@@ -92,7 +92,7 @@ http://localhost:8000
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * Enable full thread pool support
 * Enhance routing system
